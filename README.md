@@ -2,6 +2,11 @@
 
 A full-stack web application that enables students to submit campus facility complaints and allows administrators/staff to view, filter, update status, and manage complaints backed by MongoDB.
 
+## Live Deployment
+
+- **Frontend (Render Static Site)**: https://campus-complaint-frontend-2svs.onrender.com
+- **Backend API (Render Web Service)**: https://campus-complaint-backend-b2y4.onrender.com
+
 ## Features
 
 - **Dashboard**: Displays total, pending, in-progress, and resolved complaint counts.
